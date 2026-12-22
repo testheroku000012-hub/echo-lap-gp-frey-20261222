@@ -1,3 +1,9 @@
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/testheroku000012-hub/echo-lap-gp-frey-20261222/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/testheroku000012-hub/echo-lap-gp-frey-20261222/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
+Entry for the make.fun bounty [Make the best kart racer game](https://make.fun/bounty/best-kart-racer-game-20261222-1600).
+
 # ♪ Echo Lap GP ♪
 
 ![Echo Lap GP — the grid at Bellflower Ring](screenshots/1-grid.jpg)
