@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echo Lap GP — your echo kart has your back</title>
+<meta name="description" content="Echo Lap GP: an original kart racer where a translucent echo of your kart replays your racing line behind you and still collects the items you missed. 3 laps, 8 karts, drift boosts, echo rings and a pulse that wobbles rivals.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #57a64b; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Echo Lap GP kart racer. W or up arrow to drive, A and D to steer, Shift to drift, Space to use an item. Your echo kart follows your line and collects items you missed."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
